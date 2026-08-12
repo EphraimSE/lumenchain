@@ -1,0 +1,24 @@
+{
+  "name": "lumenchain",
+  "version": "1.0.0",
+  "description": "A small, original proof-of-stake blockchain and cryptocurrency, built from scratch in Node.js with zero external dependencies.",
+  "main": "src/Blockchain.js",
+  "bin": {
+    "lumenchain": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "cli": "node src/cli.js"
+  },
+  "keywords": [
+    "blockchain",
+    "cryptocurrency",
+    "proof-of-stake",
+    "ecdsa",
+    "education"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
