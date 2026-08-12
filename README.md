@@ -1,6 +1,6 @@
 # LumenChain
 
-![tests](https://github.com/<your-github-username>/lumenchain/actions/workflows/test.yml/badge.svg)
+![tests](https://github.com/ephraimse/lumenchain/actions/workflows/test.yml/badge.svg)
 
 A small, original **proof-of-stake** blockchain and cryptocurrency, written
 from scratch in Node.js. No third-party crypto or blockchain libraries —
@@ -81,7 +81,7 @@ validator who was supposed to forge it — see `Blockchain.pickValidator` and
 ## Try it
 
 ```bash
-git clone <your-fork-url>
+git clone https://github.com/EphraimSE/lumenchain.git
 cd lumenchain
 
 node src/cli.js wallet create alice          # generate a keypair + address
